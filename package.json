@@ -1,0 +1,19 @@
+{
+  "name": "m6-ae6-individual",
+  "version": "1.0.0",
+  "description": "Actividad ae6 individual de Bootcamp Fullstack JS con Skillnest",
+  "main": "index.js",
+  "type": "module",
+  
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Sebastián Gallegos Frías",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "yargs": "^18.0.0"
+  }
+}
